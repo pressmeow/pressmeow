@@ -16,7 +16,7 @@
 
 <a href="https://pressmeow.github.io/blog/"><img src="assets/notes.svg?v=cf964405" width="100%" alt="Latest notes on my blog"/></a>
 
-<a id="island" href="#island"><img src="assets/island.svg?v=536f199c" width="100%" alt="My island"/></a>
+<a id="island" href="#island"><img src="assets/island.svg?v=3ad46148" width="100%" alt="My island"/></a>
 
 <a id="pet" href="#pet"><img src="assets/pet.svg?v=50aaf809" width="100%" alt="iyyko the pet, fed by my commits and by you"/></a>
 <p align="center">
